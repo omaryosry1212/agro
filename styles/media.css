@@ -1,0 +1,575 @@
+.menu{
+    display: none;
+}
+
+@media (max-width: 1200px) {
+    nav{
+        gap: 0;
+    }
+    body{
+        overflow-x: hidden;
+    }
+    main .Blueberries {
+        /* gap: 120px; */
+        padding-left: 160px;
+    }
+
+    .Blueberries .text span,
+    .healthy .first span,
+    .healthy .second span {
+        font-size: 115px;
+    }
+
+    .fruits {
+        margin-left: 120px;
+    }
+
+    .fruits .square {
+        margin-right: 520px;
+    }
+
+    .fruits .banana {
+        margin-right: 700px;
+    }
+
+    .Garlic {
+        grid-template-columns: repeat(4 , 1fr);
+        gap: 16px;
+        margin-inline: 24px;
+    }
+
+    .Garlic .card,
+    .Garlic .card img {
+        width: 100%;
+        height: 520px;
+    }
+
+    .fresh .first {
+        gap: 70px;
+    }
+
+    .support,
+    footer {
+        gap: 80px;
+        padding-inline: 24px;
+    }
+}
+
+@media (max-width: 992px) {
+    nav .side{
+        display: none;
+    }
+    nav{
+        gap: 700px;
+    }
+    nav i{
+        display: block;
+        cursor: pointer;
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    nav img{
+        width: 75px;
+        height: 100px;
+    }
+    main {
+        height: 80vh;
+        min-height: 680px;
+    }
+    main .Blueberries {
+        justify-content: center;
+        flex-direction: column;
+        gap: 70px;
+        padding: 120px 40px 150px;
+    }
+    .Blueberries .text span,
+    .healthy .first span,
+    .healthy .second span {
+        font-size: 92px;
+    }
+    .Blueberries .one {
+        width: 135px;
+        height: 135px;
+    }
+
+    .Blueberries .two {
+        width: 78px;
+        height: 78px;
+    }
+
+    .fruits {
+        position: relative;
+        width: 900px;
+        height: 430px;
+    }
+    .fruits .square {
+        width: 190px;
+        height: 200px;
+        top: 50%;
+        left: 35%;
+        transform: translate(-50% , -50%);   
+    }
+    .fruits .banana {
+        position: absolute;
+        top: 70px;
+        left: 70px;
+        width: 300px;
+        height: 200px;
+    }
+    .fruits .veg {
+        width: 400px;
+        height: 350px;
+        margin-left: 200px;
+    }
+    .fruits .veg img,
+    .fruits .banana img {
+        width: 500px;
+        height: 310px;
+        object-fit: cover;
+    }
+    .farm {
+        gap: 60px;
+        padding: 80px 40px;
+    }
+    .farm .products {
+        gap: 45px;
+    }
+    .Perfect .argo {
+        display: none;
+    }
+    .Perfect .forYou {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        width: calc(100% - 80px);
+        height: auto;
+        min-height: 430px;
+        margin: 0 auto;
+        background-attachment: scroll;
+    }
+    .progress {
+        padding-inline: 32px;
+        margin-top: 100px;
+    }
+    .progress .fruit {
+        gap: 60px;
+    }
+    .blog .container {
+        grid-template-columns: repeat(2 , 1fr);
+        padding-inline: 24px;
+    }
+
+    .fresh .container .touch {
+        width: 50%;
+        padding: 80px 50px 0;
+    }
+    .Garlic{
+        grid-template-columns: repeat( 2 , 1fr );
+    }
+    .people .text-2 p{
+        font-size: 19px;
+    }
+    .container iframe {
+        width: 50%;
+    }
+    .fresh .first img:last-child{
+        display: none;
+    }
+    .support {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-left: 100px;
+    }
+    .support .news .input input{
+        width: 500px;
+    }
+    .support .container{
+        justify-content: center;
+        align-items: center;
+    }
+    footer {
+        gap: 80px;
+    }
+}
+
+@media (max-width: 768px) {
+    nav{
+        gap: 400px;
+    }
+    nav img{
+        width: 75px;
+        height: 100px;
+    }
+
+    main .Blueberries {
+        flex-direction: column;
+        gap: 35px;
+        padding-top: 90px;
+    }
+
+    .Blueberries .text span,
+    .healthy .first span,
+    .healthy .second span {
+        font-size: 76px;
+    }
+    
+    .Blueberries .stick{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+        margin-top: 150px;
+        margin-bottom: 0;
+    }
+    .Blueberries .stick .five{
+        width: 5px;
+        height: 100px;
+        border-radius: 10px;
+        background: #FDDB5B;
+    }
+    .Blueberries .stick .six{
+        width: 5px;
+        height: 150px;
+        border-radius: 10px;
+        background: #FDDB5B;
+    }
+    .fruits{
+        flex-direction: column;
+        width: 500px;
+        height: 700px;
+        gap: 15px;
+        margin: 0px 0px 200px 0;
+    }
+    .fruits .square{
+        display: none;
+    }
+    .fruits .banana{
+       position: relative;
+    }
+    .fruits .veg img{
+        object-fit: cover;
+    }
+    .fruits .veg{
+        width: 500px;
+        height: 700px;
+        margin: 0 0 0 150px;
+    }
+    .fruits .banana img{
+        border-radius: 10px;
+    }
+    .fruits .banana{
+        width: 500px;
+        height: 700px;
+        margin: 0 0 0 0px;
+    }
+    .fresh .first img:nth-child(4){
+        display: none;
+    }
+
+    .farm {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .farm .text {
+        align-items: center;
+    }
+
+    .farm .products {
+        grid-template-columns: repeat(4, 1fr);
+        width: 100%;
+    }
+
+    .healthy {
+        margin-top: 120px;
+        padding-inline: 20px;
+    }
+
+    .healthy .first,
+    .healthy .second {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 18px 32px;
+    }
+
+    .Perfect {
+        margin-top: 90px;
+    }
+
+    .progress .fruit {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .Garlic {
+        grid-template-columns: repeat(2, 1fr);
+        margin-top: 120px;
+    }
+
+    .people {
+        height: auto;
+        margin-top: 120px;
+        padding: 60px 24px;
+    }
+    .people .text .first{
+        display: flex;
+        flex-direction: column;
+    }
+    .people .text-2 p,
+    .people .second p,
+    .blog .text .second,
+    .progress p,
+    .Perfect .forYou p {
+        line-height: 1.7;
+    }
+
+    .juicy {
+        margin-top: 120px;
+    }
+
+    .blog .container {
+        grid-template-columns: repeat(1 , 1fr);
+    }
+
+    .fresh {
+        margin-top: 120px;
+        padding-top: 90px;
+    }
+
+    .fresh .first {
+        flex-wrap: wrap;
+        gap: 40px;
+        padding-inline: 24px;
+    }
+
+    .fresh .container {
+        flex-direction: column;
+    }
+
+    .fresh .container .touch,
+    .container iframe {
+        width: 100%;
+    }
+
+    .fresh .container .touch {
+        align-items: center;
+    }
+
+    .fresh .container .touch .text,
+    .fresh .container .touch .contact {
+        justify-content: center;
+        padding-right: 0;
+    }
+
+    .container iframe {
+        height: 420px;
+    }
+
+    .support .container {
+        flex-direction: column;
+        gap: 35px;
+        text-align: center;
+    }
+
+    .support .container .first .text {
+        align-items: center;
+    }
+    .support .news .input input{
+        width: 300px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 35px;
+        text-align: center;
+    }
+
+    footer .two ul {
+        flex-wrap: wrap;
+    }
+}
+@media (max-width: 567px) {
+    main {
+        min-height: 50vh;
+    }
+    main .Blueberries {
+        padding: 70px 20px 110px;
+    }
+    .Blueberries .text span,
+    .healthy .first span,
+    .healthy .second span {
+        font-size: 54px;
+    }
+    .Blueberries .one {
+        width: 110px;
+        height: 110px;
+    }
+    .Blueberries .two {
+        width: 64px;
+        height: 64px;
+    }
+    .Blueberries .stick{
+        margin-top: 250px;
+    }
+    .fruits {
+        flex-direction: column;
+        width: 800px;
+        height: 600px;
+        gap: 100px;
+        margin: 30px 500px 50px 0;
+    }
+    .fruits .square {
+        display: none;
+    }
+    .fruits .veg,
+    .fruits .banana {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 500px;
+        height: 600px;
+        margin: 0;
+        border: none;
+        margin-right: 250px;
+    }
+    .fruits .veg img,
+    .fruits .banana img {
+        height: 260px;
+    }
+    .farm {
+        padding: 60px 20px;
+    }
+
+    .farm .text h2,
+    .farm .text span,
+    .Perfect .forYou .text h2,
+    .Perfect .forYou .text span,
+    .progress .text,
+    .people .text h2,
+    .people .text span,
+    .blog .text .first h2,
+    .blog .text .first span,
+    .fresh .container .touch .text h2,
+    .fresh .container .touch .text span {
+        font-size: 34px;
+    }
+
+    .farm .products {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 28px;
+    }
+
+    .Perfect .forYou {
+        width: calc(100% - 32px);
+        padding: 34px 24px;
+        gap: 28px;
+        border-radius: 12px;
+    }
+
+    .progress .text,
+    .people .text .first,
+    .blog .text .first,
+    .fresh .container .touch .text {
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+    .progress .fruit .card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .progress .fruit .card .cardInfo p {
+        text-align: center;
+    }
+
+    .Garlic {
+        grid-template-columns: 1fr;
+    }
+
+    .Garlic .card,
+    .Garlic .card img {
+        height: 420px;
+    }
+
+    .people .text-2 p {
+        text-align: center;
+        font-size: 18px;
+    }
+
+    .people .text-2 .profile {
+        justify-content: center;
+    }
+
+    .juicy .pics {
+        flex-direction: column;
+    }
+
+    .juicy .pics img {
+        width: 100%;
+    }
+
+    .juicy .pics img:last-child {
+        width: 84px;
+    }
+
+    .blog .container .card .cardBody .cardImg img,
+    .blog .container .card .cardBody .cardInfo {
+        width: 100%;
+    }
+
+    .blog .container .card .cardBody .cardInfo {
+        max-width: calc(100% - 30px);
+    }
+
+    .fresh .container .touch {
+        padding: 60px 24px 0;
+        gap: 55px;
+    }
+
+    .fresh .container .touch .contact {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .fresh .container .touch .contact input,
+    .fresh .container .touch .send,
+    .fresh .container .touch .send textarea,
+    .fresh .container .touch .send button {
+        width: 100%;
+    }
+
+    .fresh .container .touch .send button {
+        margin-bottom: 80px;
+    }
+    .fresh .first img:not(:first-child){
+        display: none;
+    }
+
+    .support{
+        margin: 0;
+        align-items: flex-start;
+    }
+    .support .container{
+        align-items: flex-start;
+    }
+    .support .container .first .text{
+        align-items: flex-start;
+    }
+
+    
+    .support .container .first,
+    .support .container .second{
+        align-items: flex-start;
+        gap: 50px;
+    }
+    .support .container .first {
+        flex-direction: column;
+        
+    }
+    .support .news .input input{
+        width: 250px;
+    }
+}
